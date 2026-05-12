@@ -381,6 +381,4 @@ Then give this summary:
 
 ---
 
----
-
 *This file builds technical infrastructure for a Bittensor monitoring and alerting system. It is not financial advice. Cryptocurrency investments are highly speculative and can result in total loss of capital. Past performance is not indicative of future results. Staking rewards may constitute taxable events — consult a qualified tax professional. This file was created for the Bittensor Masterclass. Full tutorial in the description.*
